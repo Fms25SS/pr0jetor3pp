@@ -1,7 +1,7 @@
 {
   "versionCode": 12,
   "versionName": "3.0",
-  "projectorApkUrl": "https://appprojetor.netlify.app/projector-app-debug.apk",
-  "mobileApkUrl": "https://appprojetor.netlify.app/mobile-remote-debug.apk",
+  "projectorApkUrl": "https://fms25ss.github.io/pr0jetor3pp/projector-app-debug.apk",
+  "mobileApkUrl": "https://fms25ss.github.io/pr0jetor3pp/mobile-remote-debug.apk",
   "notes": "Controle via Bluetooth Low Energy (BLE HID 0x1812) + Foreground Service + foco em Touchpad e Teclado"
 }

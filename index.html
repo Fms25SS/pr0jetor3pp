@@ -103,23 +103,19 @@
         <h1>Projetor Remote</h1>
         <span class="badge">Versão 3.0</span>
 
-        <a href="./projector-app-debug.apk" download class="btn btn-primary">
-            Baixar APK do Projetor (HY300)
-            <span class="sub">Launcher leve + Servidor de Controle</span>
-        </a>
-
-        <a href="./mobile-remote-debug.apk" download class="btn btn-secondary">
+        <a href="./mobile-remote-debug.apk" download class="btn btn-primary">
             Baixar APK do Celular
-            <span class="sub">Controle Remoto, Touchpad, Teclado e Apps</span>
+            <span class="sub">Controle BLE: Touchpad, Teclado e Botões</span>
         </a>
 
         <div class="footer">
-            Para atualizar dentro dos apps, informe a URL:<br />
-            <code id="ota-url">https://SEU-SITE/version.json</code>
+            Para atualizar dentro do app, informe a URL:<br />
+            <code id="ota-url">https://fms25ss.github.io/pr0jetor3pp/version.json</code>
         </div>
     </main>
     <script>
-        document.getElementById("ota-url").textContent = window.location.origin + "/version.json";
+        const base = window.location.origin + window.location.pathname.replace(/\/[^\/]*$/, "/");
+        document.getElementById("ota-url").textContent = base + "version.json";
     </script>
 </body>
 </html>
