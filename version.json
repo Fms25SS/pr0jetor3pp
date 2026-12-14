@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "3.1",
+  "versionCode": 14,
+  "versionName": "3.2",
   "projectorApkUrl": "https://fms25ss.github.io/pr0jetor3pp/projector-app-debug.apk",
   "mobileApkUrl": "https://fms25ss.github.io/pr0jetor3pp/mobile-remote-debug.apk",
   "notes": "Bluetooth HID ativo (1 toque em Conectar) + ForegroundService + QoS banda minima"
